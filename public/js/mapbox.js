@@ -1,7 +1,8 @@
 /* eslint-disable */
+import keys from '../../config/keys';
+
 export const displayMap = locations => {
-  mapboxgl.accessToken =
-    'MAPBOX_ACCESS_TOKEN_REDACTED';
+  mapboxgl.accessToken = keys.mapBoxAccessToken;
   var map = new mapboxgl.Map({
     container: 'map',
     style: 'mapbox://styles/rasedmia/ck3cmgrsx1qa61cpiuonp0dja',
