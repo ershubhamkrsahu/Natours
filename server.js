@@ -3,6 +3,7 @@ import chalk from "chalk";
 
 import dotenv from "dotenv";
 
+dotenv.config({ path: "./.env" });
 dotenv.config({ path: "./config.env" });
 import app from "./app.js";
 
