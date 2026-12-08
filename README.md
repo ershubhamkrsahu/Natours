@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <a href="https://lakshman-natours.herokuapp.com/"><img src="https://github.com/lgope/Natours/blob/master/public/img/logo-green-round.png" alt="Natours" width="200"></a>
+  <a href="https://natours-9rj7fir0e-shubhamisok-gmailcoms-projects.vercel.app/"><img src="https://github.com/lgope/Natours/blob/master/public/img/logo-green-round.png" alt="Natours" width="200"></a>
   <br>
   Natours
   <br>
@@ -122,13 +122,13 @@ Check [Natours API Documentation](https://documenter.getpostman.com/view/8893042
 
 <b> API Features: </b>
 
-Tours List 👉🏻 https://lgope-natours.onrender.com/api/v1/tours
+Tours List 👉🏻 https://natours-9rj7fir0e-shubhamisok-gmailcoms-projects.vercel.app/api/v1/tours
 
-Tours State 👉🏻 https://lgope-natours.onrender.com/api/v1/tours/tour-stats
+Tours State 👉🏻 https://natours-9rj7fir0e-shubhamisok-gmailcoms-projects.vercel.app/api/v1/tours/tour-stats
 
-Get Top 5 Cheap Tours 👉🏻 https://lgope-natours.onrender.com/api/v1/tours/top-5-cheap
+Get Top 5 Cheap Tours 👉🏻 https://natours-9rj7fir0e-shubhamisok-gmailcoms-projects.vercel.app/api/v1/tours/top-5-cheap
 
-Get Tours Within Radius 👉🏻 https://lgope-natours.onrender.com/api/v1/tours/tours-within/200/center/34.098453,-118.096327/unit/mi
+Get Tours Within Radius 👉🏻 https://natours-9rj7fir0e-shubhamisok-gmailcoms-projects.vercel.app/api/v1/tours/tours-within/200/center/34.098453,-118.096327/unit/mi
 
 ## Deployment 🌍
 
@@ -239,7 +239,7 @@ Pull requests are welcome but please open an issue and discuss what you will do 
 
 ## Known Bugs 🚨
 
-Feel free to email me at lakshman.gope2@gmail.com if you run into any issues or have questions, ideas or concerns.
+Feel free to email me at er.shubhamkrsahu@gmail.com if you run into any issues or have questions, ideas or concerns.
 Please enjoy and feel free to share your opinion, constructive criticism, or comments about my work. Thank you! 🙂
 
 ## Future Updates 🪴
@@ -256,7 +256,7 @@ This project is open-sourced under the [MIT license](https://opensource.org/lice
 
 ## Deployed Version 🚀
 
-Live demo (Feel free to visit) 👉🏻 : https://lgope-natours.onrender.com/
+Live demo (Feel free to visit) 👉🏻 : https://natours-9rj7fir0e-shubhamisok-gmailcoms-projects.vercel.app/
 
 ## Acknowledgement 🙏🏻
 
